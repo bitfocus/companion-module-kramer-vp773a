@@ -1,0 +1,32 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "kramer-vp773a",
+	"name": "kramer-vp773a",
+	"shortname": "vp773a",
+	"description": "Controls the Kramer VP-773A presentation switcher/scaler",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-kramer-vp773a.git",
+	"bugs": "https://github.com/bitfocus/companion-module-kramer-vp773a/issues",
+	"maintainers": [
+		{
+			"name": "Sam Raby",
+			"email": "sam@samraby.co.uk"
+		},
+		{
+			"name": "Nigel Brown",
+			"email": "eventreplay@outlook.com"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Kramer",
+	"products": ["VP-773A"],
+	"keywords": ["Video switcher", "Scaler"]
+}
